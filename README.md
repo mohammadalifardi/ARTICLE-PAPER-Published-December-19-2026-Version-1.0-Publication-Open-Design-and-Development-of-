@@ -16,13 +16,17 @@ The project is implemented using Python and Flask, with SQLite for database mana
 
 **Publication Type:** Resource type
 Publication
+
 Publisher
 Zenodo
+
 Languages
 English
 
 **Repository:** [AI Translation Assistance Flask](https://github.com/mohammadalifardi/AI-translation-assistance-flask)
+
 **DOI:** https://doi.org/10.5281/zenodo.25410156
+
 **DOI:** 10.5281/zenodo.25410156
 
 
