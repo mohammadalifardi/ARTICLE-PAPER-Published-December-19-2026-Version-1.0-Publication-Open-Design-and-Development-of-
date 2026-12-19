@@ -8,7 +8,7 @@ The system combines AI-powered translation capabilities with terminology storage
 
 The project is implemented using Python and Flask, with SQLite for database management and OpenRouter API integration for AI-assisted translation.
 
-## Research Paper
+## Article reaserch
 
 **Title:** Design and Development of a Multilingual AI-Assisted Translation System with Terminology Management and Document Processing
 
